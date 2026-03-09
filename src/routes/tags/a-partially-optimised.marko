@@ -1,0 +1,6 @@
+export interface Input extends Marko.HTML.A {}
+
+<const/{ content, ...others }=input/>
+<a ...others>
+  <${input.content}/>
+</a>
